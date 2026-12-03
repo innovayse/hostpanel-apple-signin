@@ -1,0 +1,62 @@
+{
+  "manifestVersion": 2,
+  "id": "apple-signin",
+  "name": "Sign in with Apple",
+  "version": "1.0.0",
+  "author": "Innovayse",
+  "description": "Lets clients sign in to Hostpanel with their Apple ID, including Apple's private relay email addresses.",
+  "type": "App",
+  "capabilities": ["signIn"],
+  "category": "Authentication",
+  "color": "#000000",
+  "tags": ["apple", "sign-in", "login", "oauth", "openid-connect"],
+  "icon": "assets/icon.png",
+  "entryPoint": "Innovayse.Hostpanel.Plugins.AppleSignIn.Application.AppleSignInPlugin",
+  "sdkVersion": "1.0",
+  "license": "Proprietary",
+  "sdkPackageVersion": "3.19.0",
+  "minHostVersion": "0.12.0",
+  "permissions": [],
+  "documentationUrl": "https://github.com/innovayse/hostpanel-apple-signin#readme",
+  "supportUrl": "https://github.com/innovayse/hostpanel-apple-signin/issues",
+  "showInIntegrations": true,
+  "integrationsCategory": "Authentication",
+  "settings": [
+    { "key": "services_id", "label": "setting.servicesId", "type": "text", "required": true, "description": "setting.servicesId.help", "placeholder": "com.example.panel.signin" },
+    { "key": "team_id", "label": "setting.teamId", "type": "text", "required": true, "description": "setting.teamId.help", "placeholder": "A1B2C3D4E5" },
+    { "key": "key_id", "label": "setting.keyId", "type": "text", "required": true, "description": "setting.keyId.help", "placeholder": "F6G7H8I9J0" },
+    { "key": "private_key", "label": "setting.privateKey", "type": "secret", "required": true, "description": "setting.privateKey.help" }
+  ],
+  "locales": {
+    "en": {
+      "setting.servicesId": "Services ID",
+      "setting.servicesId.help": "The identifier of the Services ID created for this panel in the Apple Developer account, for example com.example.panel.signin. It is the client_id Apple sees.",
+      "setting.teamId": "Team ID",
+      "setting.teamId.help": "The 10 character Team ID shown in the Apple Developer account under Membership details.",
+      "setting.keyId": "Key ID",
+      "setting.keyId.help": "The 10 character Key ID of the key with Sign in with Apple enabled.",
+      "setting.privateKey": "Private key (.p8)",
+      "setting.privateKey.help": "The whole content of the .p8 file downloaded for the key, including the BEGIN and END lines. Stored encrypted and never shown again or written to a log."
+    },
+    "ru": {
+      "setting.servicesId": "Services ID",
+      "setting.servicesId.help": "Идентификатор Services ID, созданного для этой панели в аккаунте Apple Developer, например com.example.panel.signin. Это client_id, который видит Apple.",
+      "setting.teamId": "Team ID",
+      "setting.teamId.help": "Team ID из 10 символов, указанный в аккаунте Apple Developer в разделе Membership details.",
+      "setting.keyId": "Key ID",
+      "setting.keyId.help": "Key ID из 10 символов ключа, для которого включён Sign in with Apple.",
+      "setting.privateKey": "Закрытый ключ (.p8)",
+      "setting.privateKey.help": "Всё содержимое файла .p8, скачанного для ключа, включая строки BEGIN и END. Хранится в зашифрованном виде, больше не показывается и не пишется в журнал."
+    },
+    "hy": {
+      "setting.servicesId": "Services ID",
+      "setting.servicesId.help": "Apple Developer հաշվում այս վահանակի համար ստեղծված Services ID-ի նույնացուցիչը, օրինակ՝ com.example.panel.signin։ Դա այն client_id-ն է, որը տեսնում է Apple-ը։",
+      "setting.teamId": "Team ID",
+      "setting.teamId.help": "10 նիշանոց Team ID-ն, որը ցուցադրվում է Apple Developer հաշվի Membership details բաժնում։",
+      "setting.keyId": "Key ID",
+      "setting.keyId.help": "Sign in with Apple-ը միացված բանալու 10 նիշանոց Key ID-ն։",
+      "setting.privateKey": "Գաղտնի բանալի (.p8)",
+      "setting.privateKey.help": "Բանալու համար ներբեռնված .p8 ֆայլի ամբողջ բովանդակությունը՝ ներառյալ BEGIN և END տողերը։ Պահվում է գաղտնագրված, այլևս չի ցուցադրվում և չի գրվում մատյանում։"
+    }
+  }
+}
