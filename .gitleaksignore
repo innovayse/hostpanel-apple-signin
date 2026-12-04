@@ -1,0 +1,3 @@
+# gitleaks false positives, reviewed: test fixtures with synthetic or documented sample values, PEM marker strings, format samples and character alphabets. No live credential.
+6b5df6c2e3a0d82c27bad511e495535013e763d4:src/Innovayse.Hostpanel.Plugins.AppleSignIn/Domain/ApplePrivateKey.cs:private-key:13
+6b5df6c2e3a0d82c27bad511e495535013e763d4:tests/Innovayse.Hostpanel.Plugins.AppleSignIn.Tests/Support/AppleSamples.cs:private-key:68
